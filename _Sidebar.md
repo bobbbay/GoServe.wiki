@@ -1,0 +1,1 @@
+If you have an idea or a problem, feel free to open up a [PR](https://github.com/Bobbbay/GoServe/pulls) or [Issue](https://github.com/Bobbbay/GoServe/issues)!
