@@ -13,3 +13,5 @@ git clone https://github.com/Bobbbay/GoServe.git
 ```
 
 That's it!
+
+# Next up: [Use](https://github.com/Bobbbay/GoServe/wiki/Use) (currently 1/3)
