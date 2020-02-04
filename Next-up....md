@@ -6,3 +6,5 @@ Once you have entered the directory and ran `make`, You will be prompted to ente
 - Ignore directory
 
 And you're done!
+
+# This is followed by: [Use](https://github.com/Bobbbay/GoServe/wiki/Use)
